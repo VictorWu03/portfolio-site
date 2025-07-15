@@ -44,7 +44,7 @@ export default function Home() {
               front-end infrastructure and creating innovative developer tools.
             </p>
             <p>
-              Recipient of the President's Scholarship of Distinction, with expertise in 
+              Recipient of the President&apos;s Scholarship of Distinction, with expertise in 
               full-stack development, UI/UX design, and AI/ML applications.
             </p>
           </div>
@@ -82,7 +82,7 @@ export default function Home() {
               </div>
               <ul className="space-y-2 text-sm">
                 <li>• Engineered full-stack search infrastructure indexing 400+ dynamic resources</li>
-                <li>• Integrated Versa's GPT AI API for natural language query responses</li>
+                <li>• Integrated Versa&apos;s GPT AI API for natural language query responses</li>
                 <li>• Led website redesign improving user engagement and organic traffic by 20%</li>
                 <li>• Enhanced mobile experience and improved SEO by 30% across 400+ pages</li>
               </ul>
@@ -99,7 +99,7 @@ export default function Home() {
             </div>
             <div className="text-green-400 mb-2">University of Waterloo</div>
             <div className="text-sm mb-3 opacity-80">
-              Recipient of President's Scholarship of Distinction
+              Recipient of President&apos;s Scholarship of Distinction
             </div>
             <div className="text-sm">
               <strong>Coursework:</strong> Object Oriented Programming, Data Structures, Algorithms, 
