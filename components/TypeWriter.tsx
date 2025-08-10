@@ -9,6 +9,7 @@ interface TypeWriterProps {
   showCursor?: boolean;
   onComplete?: () => void;
   className?: string;
+  isVisible?: boolean; // New prop to trigger restart
 }
 
 export default function TypeWriter({ 
@@ -17,22 +18,34 @@ export default function TypeWriter({
   delay = 0, 
   showCursor = true, 
   onComplete,
-  className = ""
+  className = "",
+  isVisible = true
 }: TypeWriterProps) {
   const [displayText, setDisplayText] = useState('');
   const [currentIndex, setCurrentIndex] = useState(0);
   const [showCursorState, setShowCursorState] = useState(false);
 
+  // Reset animation when isVisible changes to true
   useEffect(() => {
+    if (isVisible) {
+      setDisplayText('');
+      setCurrentIndex(0);
+      setShowCursorState(false);
+    }
+  }, [isVisible]);
+
+  useEffect(() => {
+    if (!isVisible) return;
+    
     const timer = setTimeout(() => {
       setShowCursorState(true);
     }, delay);
 
     return () => clearTimeout(timer);
-  }, [delay]);
+  }, [delay, isVisible]);
 
   useEffect(() => {
-    if (!showCursorState) return;
+    if (!showCursorState || !isVisible) return;
 
     if (currentIndex < text.length) {
       const timer = setTimeout(() => {
@@ -44,7 +57,7 @@ export default function TypeWriter({
     } else if (onComplete) {
       onComplete();
     }
-  }, [currentIndex, text, speed, showCursorState, onComplete]);
+  }, [currentIndex, text, speed, showCursorState, onComplete, isVisible]);
 
   return (
     <span className={className}>

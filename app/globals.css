@@ -1,21 +1,14 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+@import 'tailwindcss';
 
 body {
   font-family: 'JetBrains Mono', 'Courier New', monospace;
-  background-color: #000000;
-  color: #00ff00;
+  background-color: #ffffff;
+  color: #374151;
   overflow-x: hidden;
-  line-height: 1.6;
+  line-height: 1.8;
+  letter-spacing: 0.02em;
 }
 
 html {
@@ -34,15 +27,15 @@ html {
 
 /* Terminal prompt styles */
 .terminal-prompt {
-  color: #00ff00;
+  color: #059669;
 }
 
 .terminal-input {
-  color: #ffffff;
+  color: #374151;
 }
 
 .terminal-output {
-  color: #cccccc;
+  color: #4b5563;
 }
 
 /* Scrollbar customization */
@@ -51,32 +44,32 @@ html {
 }
 
 ::-webkit-scrollbar-track {
-  background: #000000;
+  background: #f9fafb;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #00ff00;
+  background: #d1d5db;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #00cc00;
+  background: #9ca3af;
 }
 
 /* Selection styling */
 ::selection {
-  background: #00ff00;
-  color: #000000;
+  background: #d1fae5;
+  color: #065f46;
 }
 
 /* Link styles */
 a {
-  color: #00ff00;
+  color: #059669;
   text-decoration: none;
   transition: all 0.2s ease;
 }
 
 a:hover {
-  color: #ffffff;
-  text-shadow: 0 0 5px #00ff00;
+  color: #374151;
+  text-shadow: 0 0 5px #10b981;
 }
